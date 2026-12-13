@@ -3,7 +3,7 @@ module om1-telemetry
 go 1.25.0
 
 require (
-	github.com/klauspost/compress v1.18.6
+	github.com/klauspost/compress v1.20.2
 	github.com/prometheus/common v0.71.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.47.0
